@@ -3,7 +3,7 @@
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Titanfall 1 thread](https://discord.com/channels/747967102895390741/1563500399753822339)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> **[Download Titanfall 1 VR R8 ZIP](https://github.com/Monsterdeadwood/Titanfall1VR/releases/download/titanfall1-vr-r8-r1delta507/Titanfall1VR_R8_R1Delta_5.0.7.zip)** · [Release notes](https://github.com/Monsterdeadwood/Titanfall1VR/releases/tag/titanfall1-vr-r8-r1delta507)
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Titanfall 1 VR" width="720">
@@ -37,9 +37,9 @@ Online PvP is experimental.
 
 ## Installation
 
-1. Install **Titanfall 1** and the community-made [**R1Delta launcher**](https://r1delta.net/). Run the game once. [R1Delta downloads](https://github.com/r1delta/r1delta/releases/latest). The [R1Delta Discord](https://discord.r1delta.net/) has launcher setup help.
-2. **Put the mod archive in Titanfall’s `t1` folder**, which contains `bin`, `r1`, and `vpk`. Extract it there and keep the entire `PUT_ME_IN_GAME_FOLDER` folder.
-3. Connect your PC VR headset, open the extracted `PUT_ME_IN_GAME_FOLDER` folder, and run **`RUN_TITANFALL_VR.bat`**.
+1. Install **Titanfall 1** and [**R1Delta 5.0.7**](https://github.com/r1delta/r1delta/releases/tag/v5.0.7). The [R1Delta Discord](https://discord.r1delta.net/) has launcher setup help.
+2. Extract the full R8 ZIP to a short path near the game and connect your headset through PC OpenXR.
+3. Open **`RUN_TITANFALL_VR.bat`**. It starts the original server browser. See the included `README.txt` for Pilot and Titan controls and optional game and launcher paths.
 
 <a name="screenshots"></a>
 
